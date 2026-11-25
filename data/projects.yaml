@@ -1,3 +1,12 @@
+- title: "GCSE Maths"
+  url: "https://nadbordrozd.github.io/gcse_math/"
+  images:
+    - src: "/images/projects/gcse-maths-exercise.png"
+      alt: "GCSE Maths circle theorems question with a cyclic quadrilateral diagram and multiple-choice answers"
+    - src: "/images/projects/gcse-maths-learn.png"
+      alt: "GCSE Maths Learn page explaining the sine rule with a labelled triangle and the formula"
+  description: "A practice site for GCSE maths, Foundation and Higher, covering 185 skills from grade 1 to 9. Five-minute adaptive quick checks find where a student is in each topic, every question is generated fresh with a worked solution, and a linked set of Learn pages explains each idea in terms of the ones before it. Mock exams, achievements and a bestiary of topic monsters come as extras."
+
 - title: "Lightline"
   url: "https://nadbordrozd.github.io/lightline/"
   image: "/images/projects/lightline.png"
